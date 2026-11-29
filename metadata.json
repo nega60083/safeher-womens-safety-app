@@ -1,0 +1,6 @@
+{
+  "name": "SafeHer",
+  "description": "Your Journey. Your Safety. Your Confidence. Mobile-first personal safety companion with Smart SOS, Journey Check-In, SafeZone map, Guardian Circle, and AI Safety Assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
